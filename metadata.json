@@ -1,0 +1,6 @@
+{
+  "name": "Joe — Mathematics & Research Engineering",
+  "description": "Personal website of Joe, PhD in Mathematics and incoming Junior Research Engineer at DeepMind (February 2027).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,189 +1,40 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
   <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="robots" content="noindex, nofollow" />
-    <title>Joe</title>
-    <link rel="stylesheet" href="styles.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Joe — Mathematics &amp; Research Engineering</title>
+    <meta
+      name="description"
+      content="Personal website of Joe, PhD in Mathematics and incoming Junior Research Engineer at DeepMind (February 2027)."
+    />
+    <meta property="og:title" content="Joe — Mathematics &amp; Research Engineering" />
+    <meta
+      property="og:description"
+      content="Personal website of Joe, PhD in Mathematics and incoming Junior Research Engineer at DeepMind (February 2027)."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var pref = localStorage.getItem('joe-theme-pref') || 'system';
+          var mql = window.matchMedia('(prefers-color-scheme: dark)');
+          var isDark = pref === 'dark' || (pref === 'system' && mql.matches);
+          document.documentElement.classList.toggle('dark', isDark);
+        } catch (e) {}
+      })();
+    </script>
   </head>
-  <body id="top">
-    <header class="site-header">
-      <div class="container header-inner">
-        <a class="site-brand" href="#top">
-          <span class="brand-mark" aria-hidden="true"></span>
-          <span>Joe</span>
-        </a>
-        <nav class="site-nav" aria-label="Primary">
-          <a href="#about">About</a>
-          <a href="#research">Research</a>
-          <a href="#writing">Writing</a>
-          <a href="#contact">Contact</a>
-        </nav>
-      </div>
-    </header>
-
-    <main>
-      <div class="intro-band">
-        <section class="container intro" aria-label="Introduction">
-          <p class="intro-kicker">PhD in Mathematics · Incoming DeepMind (Feb 2027)</p>
-          <h1>Joe</h1>
-          <p class="subtitle">
-            Mathematician &amp; incoming Junior Research Engineer at DeepMind.
-          </p>
-
-          <dl class="meta-strip">
-            <div class="meta-item">
-              <dt>Background</dt>
-              <dd>PhD in Mathematics</dd>
-            </div>
-            <div class="meta-item">
-              <dt>Upcoming Role</dt>
-              <dd>Junior Research Engineer, DeepMind</dd>
-            </div>
-            <div class="meta-item">
-              <dt>Contact</dt>
-              <dd><a href="mailto:joe@example.com">joe@example.com</a></dd>
-            </div>
-          </dl>
-        </section>
-      </div>
-
-      <div class="container">
-        <section id="about" class="section">
-          <div class="section-grid">
-            <h2 class="section-label">About</h2>
-            <div class="section-body">
-              <p>
-                I hold a PhD in Mathematics and will join DeepMind as a Junior Research
-                Engineer in February 2027.
-              </p>
-              <p>
-                I keep this page intentionally small and private—there are no social
-                media links or external profiles listed here, just a brief overview of
-                my work and a way to get in touch.
-              </p>
-            </div>
-          </div>
-        </section>
-
-        <section id="research" class="section">
-          <div class="section-grid">
-            <h2 class="section-label">Research &amp; Interests</h2>
-            <div class="section-body">
-              <!-- Replace the placeholders below with your actual research topics -->
-              <ul class="interest-grid">
-                <li class="interest-cell">
-                  <span class="interest-index">01</span>
-                  <span class="interest-text">
-                    [Placeholder] Mathematical foundations of machine learning and generalization
-                  </span>
-                </li>
-                <li class="interest-cell">
-                  <span class="interest-index">02</span>
-                  <span class="interest-text">
-                    [Placeholder] Optimization, convergence theory, and high-dimensional analysis
-                  </span>
-                </li>
-                <li class="interest-cell">
-                  <span class="interest-index">03</span>
-                  <span class="interest-text">
-                    [Placeholder] Probability, stochastic processes, and sampling methods
-                  </span>
-                </li>
-                <li class="interest-cell">
-                  <span class="interest-index">04</span>
-                  <span class="interest-text">
-                    [Placeholder] Formal reasoning and algorithmic structure in learning systems
-                  </span>
-                </li>
-              </ul>
-            </div>
-          </div>
-        </section>
-
-        <section id="writing" class="section">
-          <div class="section-grid">
-            <h2 class="section-label">Publications &amp; Writing</h2>
-            <div class="section-body">
-              <!-- Replace titles, years, and href links below with your papers or notes -->
-              <ul class="writing-list">
-                <li class="writing-item">
-                  <div class="writing-row">
-                    <span class="writing-title">[Placeholder] Title of paper or preprint</span>
-                    <span class="writing-meta">
-                      <span>2026</span>
-                      <a class="writing-link" href="#">
-                        <span>Link</span>
-                        <svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                          <path d="M4.5 11.5 11.5 4.5" />
-                          <path d="M5.5 4.5h6v6" />
-                        </svg>
-                      </a>
-                    </span>
-                  </div>
-                </li>
-                <li class="writing-item">
-                  <div class="writing-row">
-                    <span class="writing-title">[Placeholder] PhD dissertation title</span>
-                    <span class="writing-meta">
-                      <span>2025</span>
-                      <a class="writing-link" href="#">
-                        <span>PDF</span>
-                        <svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                          <path d="M4.5 11.5 11.5 4.5" />
-                          <path d="M5.5 4.5h6v6" />
-                        </svg>
-                      </a>
-                    </span>
-                  </div>
-                </li>
-                <li class="writing-item">
-                  <div class="writing-row">
-                    <span class="writing-title">[Placeholder] Short technical note or expository write-up</span>
-                    <span class="writing-meta">
-                      <span>2025</span>
-                      <a class="writing-link" href="#">
-                        <span>Notes</span>
-                        <svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                          <path d="M4.5 11.5 11.5 4.5" />
-                          <path d="M5.5 4.5h6v6" />
-                        </svg>
-                      </a>
-                    </span>
-                  </div>
-                </li>
-              </ul>
-            </div>
-          </div>
-        </section>
-
-        <section id="contact" class="section">
-          <div class="section-grid">
-            <h2 class="section-label">Contact</h2>
-            <div class="section-body">
-              <!-- Replace joe@example.com with your real email address -->
-              <div class="contact-box">
-                <p class="contact-copy">Email is the best way to reach me.</p>
-                <a class="email-link" href="mailto:joe@example.com">
-                  <svg class="icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <rect x="2" y="3.5" width="12" height="9" rx="1.5" />
-                    <path d="M2.5 4.5 8 8.5l5.5-4" />
-                  </svg>
-                  <span>joe@example.com</span>
-                </a>
-              </div>
-            </div>
-          </div>
-        </section>
-      </div>
-    </main>
-
-    <footer class="site-footer">
-      <div class="container footer-inner">
-        <span>Joe</span>
-        <a class="footer-top" href="#top">Back to top</a>
-      </div>
-    </footer>
+  <body class="bg-white text-[#202124] dark:bg-[#202124] dark:text-[#e8eaed] antialiased selection:bg-[#1a73e8]/15 selection:text-[#1a73e8] dark:selection:bg-[#8ab4f8]/25 dark:selection:text-[#e8eaed]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
